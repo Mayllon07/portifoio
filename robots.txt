@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://mayllonwebdesigner.com.br/sitemap.xml
