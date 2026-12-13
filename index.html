@@ -78,6 +78,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* ---------- cabeçalho (cartão branco) ---------- */
 .hdr{position:sticky;top:0;z-index:40;height:calc(var(--hh) + var(--tm))}
+@media (max-width:999px){.hdr::before{content:"";position:absolute;left:0;right:0;top:0;height:calc(var(--tm) + 34px);background:linear-gradient(var(--papel) calc(var(--tm) + 8px),rgba(245,244,239,0));pointer-events:none;z-index:-1}}
 .hdr-in{position:absolute;top:var(--tm);left:var(--tm);right:var(--tm);background:var(--branco);border-radius:18px;
   box-shadow:0 0 0 1px var(--linha),0 16px 36px -24px rgba(15,15,14,.30);
   display:grid;align-items:center;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"logo menu";
